@@ -1,0 +1,55 @@
+version: '3.8'
+
+services:
+  prometheus:
+    image: prom/prometheus
+    volumes:
+      - ./prometheus.yml:/etc/prometheus/prometheus.yml
+      - prometheus-data:/prometheus  # 👈 Agrega persistencia para Prometheus
+    ports:
+      - "9090:9090"
+    networks:
+      - monitoring
+
+  grafana:
+    image: grafana/grafana
+    ports:
+      - "3000:3000"
+    volumes:
+      - grafana-data:/var/lib/grafana  # 👈 ¡CLAVE! Esto guarda tus dashboards
+    networks:
+      - monitoring
+    depends_on:
+      - prometheus
+      - loki
+
+  loki:
+    image: grafana/loki:2.9.0
+    command: -config.file=/etc/loki/local-config.yaml
+    ports:
+      - "3100:3100"
+    volumes:
+      - loki-data:/loki  # 👈 Persistencia para logs
+    networks:
+      - monitoring
+
+  promtail:
+    image: grafana/promtail:2.9.0
+    volumes:
+      - c:/tmp:/tmp
+      - ./promtail-config.yml:/etc/promtail/config.yml
+      - promtail-positions:/tmp/positions  # 👈 Guarda la posición de lectura
+    command: -config.file=/etc/promtail/config.yml
+    networks:
+      - monitoring
+
+# 👇 DEFINICIÓN DE VOLÚMENES (lo que hace que los datos persistan)
+volumes:
+  prometheus-data:
+  grafana-data:
+  loki-data:
+  promtail-positions:
+
+networks:
+  monitoring:
+    driver: bridge

@@ -1,0 +1,103 @@
+2026-04-19T01:31:18.898-05:00  INFO 3584 --- [HelloRestPrometheus] [main] c.i.H.HelloRestPrometheusApplication     : Starting HelloRestPrometheusApplication using Java 21 with PID 3584 (C:\dev\HelloRestPrometheus\target\classes started by Yasmani in C:\dev\HelloRestPrometheus)
+2026-04-19T01:31:18.902-05:00  INFO 3584 --- [HelloRestPrometheus] [main] c.i.H.HelloRestPrometheusApplication     : No active profile set, falling back to 1 default profile: "default"
+2026-04-19T01:31:20.266-05:00  INFO 3584 --- [HelloRestPrometheus] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-04-19T01:31:20.283-05:00  INFO 3584 --- [HelloRestPrometheus] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-04-19T01:31:20.284-05:00  INFO 3584 --- [HelloRestPrometheus] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.20]
+2026-04-19T01:31:20.366-05:00  INFO 3584 --- [HelloRestPrometheus] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1400 ms
+2026-04-19T01:31:21.468-05:00  INFO 3584 --- [HelloRestPrometheus] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 3 endpoints beneath base path '/actuator'
+2026-04-19T01:31:21.597-05:00  INFO 3584 --- [HelloRestPrometheus] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-04-19T01:31:21.610-05:00  INFO 3584 --- [HelloRestPrometheus] [main] c.i.H.HelloRestPrometheusApplication     : Started HelloRestPrometheusApplication in 3.371 seconds (process running for 4.162)
+2026-04-19T01:31:22.397-05:00  INFO 3584 --- [HelloRestPrometheus] [http-nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-19T01:31:22.398-05:00  INFO 3584 --- [HelloRestPrometheus] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-04-19T01:31:22.400-05:00  INFO 3584 --- [HelloRestPrometheus] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-04-19T01:31:22.467-05:00  INFO 3584 --- [HelloRestPrometheus] [http-nio-8080-exec-2] c.i.H.controller.GreetingController      : Hola manuel, bienvenido 🚀
+2026-04-19T01:31:23.380-05:00  INFO 3584 --- [HelloRestPrometheus] [http-nio-8080-exec-3] c.i.H.controller.GreetingController      : Hola manuel, bienvenido 🚀
+2026-04-19T01:31:24.576-05:00  INFO 3584 --- [HelloRestPrometheus] [http-nio-8080-exec-6] c.i.H.controller.GreetingController      : Hola manuel, bienvenido 🚀
+2026-04-19T01:31:26.226-05:00  INFO 3584 --- [HelloRestPrometheus] [http-nio-8080-exec-5] c.i.H.controller.GreetingController      : Hola manuel, bienvenido 🚀
+2026-04-19T01:31:49.864-05:00  INFO 3584 --- [HelloRestPrometheus] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-04-19T01:31:49.877-05:00  INFO 3584 --- [HelloRestPrometheus] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-04-19T01:31:54.068-05:00  INFO 6284 --- [HelloRestPrometheus] [main] c.i.H.HelloRestPrometheusApplication     : Starting HelloRestPrometheusApplication using Java 21 with PID 6284 (C:\dev\HelloRestPrometheus\target\classes started by Yasmani in C:\dev\HelloRestPrometheus)
+2026-04-19T01:31:54.071-05:00 DEBUG 6284 --- [HelloRestPrometheus] [main] c.i.H.HelloRestPrometheusApplication     : Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-04-19T01:31:54.072-05:00  INFO 6284 --- [HelloRestPrometheus] [main] c.i.H.HelloRestPrometheusApplication     : No active profile set, falling back to 1 default profile: "default"
+2026-04-19T01:31:55.440-05:00  INFO 6284 --- [HelloRestPrometheus] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-04-19T01:31:55.456-05:00  INFO 6284 --- [HelloRestPrometheus] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-04-19T01:31:55.457-05:00  INFO 6284 --- [HelloRestPrometheus] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.20]
+2026-04-19T01:31:55.527-05:00  INFO 6284 --- [HelloRestPrometheus] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1391 ms
+2026-04-19T01:31:56.336-05:00  INFO 6284 --- [HelloRestPrometheus] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 3 endpoints beneath base path '/actuator'
+2026-04-19T01:31:56.444-05:00  INFO 6284 --- [HelloRestPrometheus] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-04-19T01:31:56.455-05:00  INFO 6284 --- [HelloRestPrometheus] [main] c.i.H.HelloRestPrometheusApplication     : Started HelloRestPrometheusApplication in 3.087 seconds (process running for 3.885)
+2026-04-19T01:31:59.234-05:00  INFO 6284 --- [HelloRestPrometheus] [http-nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-19T01:31:59.235-05:00  INFO 6284 --- [HelloRestPrometheus] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-04-19T01:31:59.236-05:00  INFO 6284 --- [HelloRestPrometheus] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-04-19T01:32:02.444-05:00  INFO 6284 --- [HelloRestPrometheus] [http-nio-8080-exec-3] c.i.H.controller.GreetingController      : Hola manuel, bienvenido 🚀
+2026-04-19T01:32:03.749-05:00  INFO 6284 --- [HelloRestPrometheus] [http-nio-8080-exec-4] c.i.H.controller.GreetingController      : Hola manuel, bienvenido 🚀
+2026-04-19T01:32:04.849-05:00  INFO 6284 --- [HelloRestPrometheus] [http-nio-8080-exec-6] c.i.H.controller.GreetingController      : Hola manuel, bienvenido 🚀
+2026-04-19T01:33:53.214-05:00  INFO 6284 --- [HelloRestPrometheus] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-04-19T01:33:53.227-05:00  INFO 6284 --- [HelloRestPrometheus] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-04-19T01:33:56.464-05:00  INFO 26268 --- [HelloRestPrometheus] [main] c.i.H.HelloRestPrometheusApplication     : Starting HelloRestPrometheusApplication using Java 21 with PID 26268 (C:\dev\HelloRestPrometheus\target\classes started by Yasmani in C:\dev\HelloRestPrometheus)
+2026-04-19T01:33:56.469-05:00 DEBUG 26268 --- [HelloRestPrometheus] [main] c.i.H.HelloRestPrometheusApplication     : Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-04-19T01:33:56.470-05:00  INFO 26268 --- [HelloRestPrometheus] [main] c.i.H.HelloRestPrometheusApplication     : No active profile set, falling back to 1 default profile: "default"
+2026-04-19T01:33:57.770-05:00  INFO 26268 --- [HelloRestPrometheus] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-04-19T01:33:57.785-05:00  INFO 26268 --- [HelloRestPrometheus] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-04-19T01:33:57.785-05:00  INFO 26268 --- [HelloRestPrometheus] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.20]
+2026-04-19T01:33:57.856-05:00  INFO 26268 --- [HelloRestPrometheus] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1318 ms
+2026-04-19T01:33:58.688-05:00  INFO 26268 --- [HelloRestPrometheus] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 3 endpoints beneath base path '/actuator'
+2026-04-19T01:33:58.793-05:00  INFO 26268 --- [HelloRestPrometheus] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-04-19T01:33:58.805-05:00  INFO 26268 --- [HelloRestPrometheus] [main] c.i.H.HelloRestPrometheusApplication     : Started HelloRestPrometheusApplication in 3.039 seconds (process running for 3.793)
+2026-04-19T01:33:59.230-05:00  INFO 26268 --- [HelloRestPrometheus] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-19T01:33:59.230-05:00  INFO 26268 --- [HelloRestPrometheus] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-04-19T01:33:59.233-05:00  INFO 26268 --- [HelloRestPrometheus] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-04-19T01:34:21.790-05:00  INFO 26268 --- [HelloRestPrometheus] [http-nio-8080-exec-7] c.i.H.controller.GreetingController      : Hola manuel, bienvenido 🚀
+2026-04-19T01:34:23.014-05:00  INFO 26268 --- [HelloRestPrometheus] [http-nio-8080-exec-8] c.i.H.controller.GreetingController      : Hola manuel, bienvenido 🚀
+2026-04-19T01:34:55.443-05:00  INFO 26268 --- [HelloRestPrometheus] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-04-19T01:34:55.454-05:00  INFO 26268 --- [HelloRestPrometheus] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-04-19T01:35:05.677-05:00  INFO 17792 --- [HelloRestPrometheus] [main] c.i.H.HelloRestPrometheusApplication     : Starting HelloRestPrometheusApplication using Java 21 with PID 17792 (C:\dev\HelloRestPrometheus\target\classes started by Yasmani in C:\dev\HelloRestPrometheus)
+2026-04-19T01:35:05.683-05:00 DEBUG 17792 --- [HelloRestPrometheus] [main] c.i.H.HelloRestPrometheusApplication     : Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-04-19T01:35:05.684-05:00  INFO 17792 --- [HelloRestPrometheus] [main] c.i.H.HelloRestPrometheusApplication     : No active profile set, falling back to 1 default profile: "default"
+2026-04-19T01:35:06.927-05:00  INFO 17792 --- [HelloRestPrometheus] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-04-19T01:35:06.941-05:00  INFO 17792 --- [HelloRestPrometheus] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-04-19T01:35:06.941-05:00  INFO 17792 --- [HelloRestPrometheus] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.20]
+2026-04-19T01:35:07.008-05:00  INFO 17792 --- [HelloRestPrometheus] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1253 ms
+2026-04-19T01:35:07.762-05:00  INFO 17792 --- [HelloRestPrometheus] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 3 endpoints beneath base path '/actuator'
+2026-04-19T01:35:07.865-05:00  INFO 17792 --- [HelloRestPrometheus] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-04-19T01:35:07.877-05:00  INFO 17792 --- [HelloRestPrometheus] [main] c.i.H.HelloRestPrometheusApplication     : Started HelloRestPrometheusApplication in 2.9 seconds (process running for 3.744)
+2026-04-19T01:35:09.231-05:00  INFO 17792 --- [HelloRestPrometheus] [http-nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-19T01:35:09.232-05:00  INFO 17792 --- [HelloRestPrometheus] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-04-19T01:35:09.234-05:00  INFO 17792 --- [HelloRestPrometheus] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-04-19T01:35:11.335-05:00  INFO 17792 --- [HelloRestPrometheus] [http-nio-8080-exec-4] c.i.H.controller.GreetingController      : Hola manuel, bienvenido 🚀
+2026-04-19T01:35:12.804-05:00  INFO 17792 --- [HelloRestPrometheus] [http-nio-8080-exec-1] c.i.H.controller.GreetingController      : Hola manuel, bienvenido 🚀
+2026-04-19T01:37:02.964-05:00  INFO 17792 --- [HelloRestPrometheus] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-04-19T01:37:02.982-05:00  INFO 17792 --- [HelloRestPrometheus] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-04-19T01:37:06.707-05:00  INFO 3204 --- [HelloRestPrometheus] [main] c.i.H.HelloRestPrometheusApplication     : Starting HelloRestPrometheusApplication using Java 21 with PID 3204 (C:\dev\HelloRestPrometheus\target\classes started by Yasmani in C:\dev\HelloRestPrometheus)
+2026-04-19T01:37:06.712-05:00 DEBUG 3204 --- [HelloRestPrometheus] [main] c.i.H.HelloRestPrometheusApplication     : Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-04-19T01:37:06.713-05:00  INFO 3204 --- [HelloRestPrometheus] [main] c.i.H.HelloRestPrometheusApplication     : No active profile set, falling back to 1 default profile: "default"
+2026-04-19T01:37:07.960-05:00  INFO 3204 --- [HelloRestPrometheus] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-04-19T01:37:07.972-05:00  INFO 3204 --- [HelloRestPrometheus] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-04-19T01:37:07.973-05:00  INFO 3204 --- [HelloRestPrometheus] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.20]
+2026-04-19T01:37:08.044-05:00  INFO 3204 --- [HelloRestPrometheus] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1267 ms
+2026-04-19T01:37:08.857-05:00  INFO 3204 --- [HelloRestPrometheus] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 3 endpoints beneath base path '/actuator'
+2026-04-19T01:37:08.960-05:00  INFO 3204 --- [HelloRestPrometheus] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-04-19T01:37:08.971-05:00  INFO 3204 --- [HelloRestPrometheus] [main] c.i.H.HelloRestPrometheusApplication     : Started HelloRestPrometheusApplication in 2.937 seconds (process running for 3.706)
+2026-04-19T01:37:09.211-05:00  INFO 3204 --- [HelloRestPrometheus] [http-nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-19T01:37:09.211-05:00  INFO 3204 --- [HelloRestPrometheus] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-04-19T01:37:09.213-05:00  INFO 3204 --- [HelloRestPrometheus] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-04-19T01:37:11.548-05:00  INFO 3204 --- [HelloRestPrometheus] [http-nio-8080-exec-3] c.i.H.controller.GreetingController      : Hola manuel, bienvenido 🚀
+2026-04-19T01:37:34.419-05:00  INFO 3204 --- [HelloRestPrometheus] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-04-19T01:37:34.430-05:00  INFO 3204 --- [HelloRestPrometheus] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-04-19T01:37:37.761-05:00  INFO 23376 --- [HelloRestPrometheus] [main] c.i.H.HelloRestPrometheusApplication     : Starting HelloRestPrometheusApplication using Java 21 with PID 23376 (C:\dev\HelloRestPrometheus\target\classes started by Yasmani in C:\dev\HelloRestPrometheus)
+2026-04-19T01:37:37.767-05:00 DEBUG 23376 --- [HelloRestPrometheus] [main] c.i.H.HelloRestPrometheusApplication     : Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-04-19T01:37:37.768-05:00  INFO 23376 --- [HelloRestPrometheus] [main] c.i.H.HelloRestPrometheusApplication     : No active profile set, falling back to 1 default profile: "default"
+2026-04-19T01:37:39.000-05:00  INFO 23376 --- [HelloRestPrometheus] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-04-19T01:37:39.014-05:00  INFO 23376 --- [HelloRestPrometheus] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-04-19T01:37:39.014-05:00  INFO 23376 --- [HelloRestPrometheus] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.20]
+2026-04-19T01:37:39.086-05:00  INFO 23376 --- [HelloRestPrometheus] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1255 ms
+2026-04-19T01:37:39.866-05:00  INFO 23376 --- [HelloRestPrometheus] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 3 endpoints beneath base path '/actuator'
+2026-04-19T01:37:39.967-05:00  INFO 23376 --- [HelloRestPrometheus] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-04-19T01:37:39.975-05:00  INFO 23376 --- [HelloRestPrometheus] [main] c.i.H.HelloRestPrometheusApplication     : Started HelloRestPrometheusApplication in 2.916 seconds (process running for 3.692)
+2026-04-19T01:37:43.523-05:00  INFO 23376 --- [HelloRestPrometheus] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-19T01:37:43.525-05:00  INFO 23376 --- [HelloRestPrometheus] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-04-19T01:37:43.527-05:00  INFO 23376 --- [HelloRestPrometheus] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-04-19T01:37:43.604-05:00  INFO 23376 --- [HelloRestPrometheus] [http-nio-8080-exec-1] c.i.H.controller.GreetingController      : Hola manuel, bienvenido 🚀
+2026-04-19T01:37:44.893-05:00  INFO 23376 --- [HelloRestPrometheus] [http-nio-8080-exec-5] c.i.H.controller.GreetingController      : Hola manuel, bienvenido 🚀
+2026-04-19T01:40:03.643-05:00  INFO 23376 --- [HelloRestPrometheus] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-04-19T01:40:03.655-05:00  INFO 23376 --- [HelloRestPrometheus] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete

@@ -1,0 +1,27 @@
+spring:
+  application:
+    name: HelloRestPrometheus
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,prometheus
+  endpoint:
+    prometheus:
+      enabled: true
+  metrics:
+    tags:
+      application: demo-service
+
+# Configuración de logging para Spring Boot 4.x
+logging:
+  file:
+    #path: c:\tmp\           # El DIRECTORIO (no el archivo)
+    name: /tmp/spring-app.log  # El NOMBRE del archivo
+  logback:
+    rolling:
+      max-history: 7
+  level:
+    root: INFO
+    com.inamsay: DEBUG
